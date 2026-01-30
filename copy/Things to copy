@@ -1,0 +1,81 @@
+
+
+
+<!-- For labels -->
+<label for=""> first name</label>
+     <br>
+     <input type="text">
+     <br>
+
+        <!-- Fonts -->
+      <br>
+            <i>italic</i>
+            <br>
+            <u>underline</u>
+            <br>
+            <s>strikethrough</s>
+            <br>
+            <em>empatize</em>
+            <br>
+            <strong>strong </strong>
+            <br>
+            <hr>
+       <!-- table -->
+             <table>
+    <tr>
+        <th>Month</th>
+        <th>Saving</th>
+    </tr>
+    <tr>
+        <td>January</td>
+        <td>$100</td>
+    </tr>
+    <tr>
+        <td>Feburary</td>
+        <td>$80</td>
+    </tr>
+  </table>
+
+
+  <!-- Forms -->
+   <form action="">
+    <label for=""> first name</label>
+     <br>
+     <input type="text">
+     <br>
+      <label for=""> last name</label>
+     <br>
+     <input type="text">
+     <br>
+     <label for=""> Age </label>
+     <br>
+     <input type="number">
+     <br>
+     <label for=""> Password </label>
+     <br>
+     <input type="password">
+     <br>
+
+     <label for=""> Email</label>
+     <br>
+     <input type="email">
+     <br>
+     <label for=""> ethnicity</label>
+     <br>
+     <select name="" id="">
+        <option value="Asian">Asian</option>
+        <option value="African">African</option>
+        <option value="European">european</option>
+        <option value="Hispanic">Hispanic</option>
+        <option value="Multi">Multi</option>
+     </select>
+     <label for=""> lets blog</label>
+     <br>
+     <textarea name="" id="" cols="30" rows="10"></textarea>
+     <br>
+     <label for=""> Button</label>
+     <br>
+     <input type="button">
+     <br>
+     
+  </form>

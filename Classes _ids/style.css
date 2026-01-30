@@ -1,0 +1,19 @@
+.city {
+    color: rgb(51, 255, 0);
+    font-family: Arial, sans-serif;
+}
+#london {
+    font-size: 20px;
+    font-weight: bold;
+    background-color: purple;
+}
+#paris {
+    font-size: 20px;
+    font-weight: bold;
+    background-color: rgb(61, 165, 104);
+}
+#tokyo {
+    font-size: 20px;
+    font-weight: bold;
+    background-color: rgb(51, 38, 167);
+}

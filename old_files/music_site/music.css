@@ -1,0 +1,13 @@
+table, th, td {
+    border: 1px solid black;
+    margin: 0 auto;
+}
+
+table {
+    background-color: rgb(189, 137, 41);
+    margin-top: 30%;
+}
+th, td {
+    padding: 10px;
+    
+}
